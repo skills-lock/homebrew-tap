@@ -4,26 +4,26 @@
 class SkilLock < Formula
   desc "Pin approved AI Skill behavior and block unapproved drift in CI"
   homepage "https://github.com/skills-lock/skil-lock"
-  version "0.2.3"
+  version "0.2.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/skills-lock/skil-lock/releases/download/v0.2.3/skil-lock_0.2.3_darwin_arm64.tar.gz"
-      sha256 "79af6f4338d79a806e61f2f8a2112732e611535db2c5ba0fb20d5e84edc11d1c"
+      url "https://github.com/skills-lock/skil-lock/releases/download/v0.2.4/skil-lock_0.2.4_darwin_arm64.tar.gz"
+      sha256 "6242c10ba19bb163958bc7c599ce6204e46f9cf082404e4df0a843a929f0c0f3"
     else
-      url "https://github.com/skills-lock/skil-lock/releases/download/v0.2.3/skil-lock_0.2.3_darwin_amd64.tar.gz"
-      sha256 "0605677e5bd9ca4c4416d5f8e9f5a41d1f50fea318825c727d1c1275749a53f1"
+      url "https://github.com/skills-lock/skil-lock/releases/download/v0.2.4/skil-lock_0.2.4_darwin_amd64.tar.gz"
+      sha256 "4f3fd8b50055eaeebf378ee6d26406f88b280e31ddd8a2d02dd54705d64fc76a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skills-lock/skil-lock/releases/download/v0.2.3/skil-lock_0.2.3_linux_arm64.tar.gz"
-      sha256 "1a4063bccc6a8a2e31314e9844cff7ebc79edaaf938b3a07d7ae1a4f589977a3"
+      url "https://github.com/skills-lock/skil-lock/releases/download/v0.2.4/skil-lock_0.2.4_linux_arm64.tar.gz"
+      sha256 "b71b6b4b6bd2d6a9051144a61df8201c4d2f51eec0cc9b1853bfd3928a7f6d38"
     else
-      url "https://github.com/skills-lock/skil-lock/releases/download/v0.2.3/skil-lock_0.2.3_linux_amd64.tar.gz"
-      sha256 "2b1581f54350d8e9513e835d75a8335aa31f391831152f97e655a5d4e1209e3d"
+      url "https://github.com/skills-lock/skil-lock/releases/download/v0.2.4/skil-lock_0.2.4_linux_amd64.tar.gz"
+      sha256 "71969fdacd9479cc65c9ffb5bd4810bb5a6f55c2ffef62d08222de777fa8ed5e"
     end
   end
 
